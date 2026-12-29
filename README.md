@@ -1,4 +1,4 @@
-![ML Banner](ML%20Banner.png)
+![ML Banner](ai-safety.webp)
 
 
 [![Open Source](https://img.shields.io/badge/Open%20Source-Yes-green)](https://en.wikipedia.org/wiki/Open_source)
